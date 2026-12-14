@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" type="image/png" href="https://spectrogy.com/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="https://spectrogy.com/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="https://spectrogy.com/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://spectrogy.com/favicon/apple-touch-icon.png" />
+
+    <title>Page not found · SPECTROGY</title>
+    <meta name="description" content="This page does not exist.">
+
+    <style>
+        :root{
+            --accent:#2B4C7E;
+            --accent-soft:#3B6BA5;
+            --glass:rgba(255,255,255,.92);
+            --ink:#0b1220;
+            --muted:#5b6577;
+            --line:rgba(0,0,0,.08);
+            --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+        }
+
+        *{box-sizing:border-box}
+
+        html,body{
+            margin:0;
+            min-height:100%;
+            font-family: Inter, system-ui, -apple-system, sans-serif;
+            color: var(--ink);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Absolute URLs: the same file is served by spectrogy.com, pool and spectra hosts */
+        .bg{
+            position:fixed;
+            inset:0;
+            background:
+                linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.35)),
+                url('https://spectrogy.com/images/vfi3.webp');
+            background-size: cover;
+            background-position: center;
+            z-index:-1;
+        }
+
+        .page{
+            max-width: 980px;
+            min-height: 100vh;
+            margin: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card{
+            background: var(--glass);
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 12px;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.4);
+        }
+
+        /* Header (same as main page) */
+        header{
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo{
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .tagline{
+            font-size: 13px;
+            opacity: .75;
+            font-family: var(--mono);
+        }
+        .account-btn{
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            transition: background .2s ease, transform .2s ease;
+            white-space: nowrap;
+        }
+        .account-btn:hover{ background: var(--accent-soft); transform: translateY(-1px); }
+        .account-btn svg{ width: 13px; height: 13px; }
+
+        /* Main error block */
+        .lost{
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            align-items: center;
+            padding: 36px 32px;
+        }
+        .kicker{
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+        .code{
+            font-family: var(--mono);
+            font-size: clamp(64px, 11vw, 112px);
+            font-weight: 700;
+            line-height: 1;
+            letter-spacing: -0.02em;
+            color: var(--accent);
+            margin: 0 0 10px;
+        }
+        h1{
+            margin: 0 0 10px;
+            font-weight: 300;
+            font-size: clamp(1.375rem, 2.4vw, 1.95rem);
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+        }
+        h1 b{ font-weight: 600; color: var(--accent); }
+        .lead{
+            font-size: 14px;
+            line-height: 1.55;
+            margin: 0 0 18px;
+            color: #1f2937;
+            max-width: 420px;
+        }
+        .path{
+            display: inline-block;
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            vertical-align: bottom;
+            font-family: var(--mono);
+            font-size: 12px;
+            background: rgba(11,18,32,0.05);
+            border: 1px solid rgba(11,18,32,0.08);
+            padding: 2px 6px;
+            border-radius: 5px;
+        }
+
+        .cta-row{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+        .cta-row a{
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            border: 1px solid var(--accent);
+            transition: background .2s ease, transform .2s ease;
+        }
+        .cta-row a svg{ width: 15px; height: 15px; flex-shrink: 0; }
+        .cta-row a.primary{ background: var(--accent); color: #fff; }
+        .cta-row a.primary:hover{ background: var(--accent-soft); transform: translateY(-1px); }
+        .cta-row a.secondary{ background: transparent; color: var(--accent); }
+        .cta-row a.secondary:hover{ background: rgba(43,76,126,0.08); }
+
+        /* Flat trace: "no signal" readout */
+        .scope{
+            background: linear-gradient(180deg, rgba(43,76,126,0.05), rgba(43,76,126,0.01));
+            border: 1px solid rgba(43,76,126,0.16);
+            border-radius: 12px;
+            padding: 14px 16px 12px;
+        }
+        .scope-head{
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--mono);
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 8px;
+        }
+        .scope-head .live{
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--accent);
+        }
+        .dot{
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+            animation: pulse 2.2s infinite;
+        }
+        @keyframes pulse{
+            0%{ box-shadow: 0 0 0 0 rgba(43,76,126,.55); }
+            70%{ box-shadow: 0 0 0 8px rgba(43,76,126,0); }
+            100%{ box-shadow: 0 0 0 0 rgba(43,76,126,0); }
+        }
+        .scope svg{ display: block; width: 100%; height: auto; }
+        .trace{
+            stroke-dasharray: 900;
+            stroke-dashoffset: 900;
+            animation: draw 2.4s ease-out .2s forwards;
+        }
+        @keyframes draw{ to{ stroke-dashoffset: 0; } }
+        .scope-foot{
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--mono);
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 6px;
+        }
+
+        footer{
+            text-align: center;
+            font-size: 12px;
+            padding: 20px 0;
+            color: rgba(255,255,255,0.85);
+        }
+        footer a{ color: rgba(255,255,255,0.7); text-decoration: none; }
+        footer a:hover{ color: #fff; }
+
+        @media (prefers-reduced-motion: reduce){
+            .trace{ animation: none; stroke-dashoffset: 0; }
+            .dot{ animation: none; }
+        }
+        @media (max-width: 720px){
+            .lost{ grid-template-columns: 1fr; padding: 26px 22px; }
+            .scope{ order: -1; }
+        }
+        @media (max-width: 480px){
+            .tagline{ display: none; }
+            .account-btn{ padding: 7px 11px; font-size: 11px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<main class="page">
+
+    <header class="card">
+        <div>
+            <a href="https://spectrogy.com/" class="logo">SPECTROGY</a>
+            <div class="tagline">Deep-Tech Sensing Platform</div>
+        </div>
+        <a href="https://app.spectrogy.com/" target="_blank" rel="noopener noreferrer" class="account-btn" aria-label="Open account dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+            </svg>
+            Log In
+        </a>
+    </header>
+
+    <section class="card lost">
+        <div>
+            <span class="kicker">Page not found</span>
+            <p class="code" aria-hidden="true">404</p>
+            <h1>No signal at <b>this address</b>.</h1>
+            <p class="lead">
+                The page <span class="path" id="req-path">you requested</span> does not exist or has moved.
+                The rest of the site is where you left it.
+            </p>
+            <div class="cta-row">
+                <a href="/" class="primary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/>
+                    </svg>
+                    Back to homepage
+                </a>
+                <a href="mailto:hello@spectrogy.com?subject=Broken%20link" class="secondary" id="report-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>
+                    </svg>
+                    Report a broken link
+                </a>
+            </div>
+        </div>
+
+        <div class="scope" aria-hidden="true">
+            <div class="scope-head">
+                <span class="live"><span class="dot"></span>Channel scan</span>
+                <span>HTTP 404</span>
+            </div>
+            <svg viewBox="0 0 400 180" fill="none">
+                <!-- grid -->
+                <g stroke="rgba(43,76,126,0.10)" stroke-width="1">
+                    <path d="M0 30H400M0 60H400M0 90H400M0 120H400M0 150H400"/>
+                    <path d="M50 0V180M100 0V180M150 0V180M200 0V180M250 0V180M300 0V180M350 0V180"/>
+                </g>
+                <!-- detection threshold -->
+                <path d="M0 60H400" stroke="rgba(43,76,126,0.45)" stroke-width="1" stroke-dasharray="4 5"/>
+                <text x="396" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#5b6577">threshold</text>
+                <!-- baseline noise, nothing above threshold -->
+                <path class="trace" stroke="#2B4C7E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"
+                      d="M0 142 L12 140 L22 145 L34 139 L46 143 L58 138 L70 144 L82 141 L94 146 L106 140 L118 143 L130 137 L142 144 L154 141 L166 145 L178 139 L190 142 L202 136 L214 143 L226 140 L238 146 L250 141 L262 144 L274 138 L286 143 L298 140 L310 145 L322 139 L334 142 L346 137 L358 144 L370 141 L382 145 L394 140 L400 142"/>
+            </svg>
+            <div class="scope-foot">
+                <span>t →</span>
+                <span>no peaks detected</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div style="margin-bottom:10px;">
+            <a href="https://www.linkedin.com/company/spectrogy/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+            <a href="mailto:hello@spectrogy.com">E-Mail</a> ·
+            <a href="https://t.me/spectrogy" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </div>
+        SPECTROGY © 2026 · spectrogy.com · Patent RU 2872772
+    </footer>
+
+</main>
+
+<script>
+    // Show the requested path; textContent keeps it inert
+    (function () {
+        var el = document.getElementById('req-path');
+        var p = location.pathname || '';
+        try { p = decodeURIComponent(p); } catch (e) { /* malformed escape: keep raw path */ }
+        if (el && p && p !== '/') { el.textContent = p; el.title = p; }
+        var mail = document.getElementById('report-link');
+        if (mail) {
+            mail.href = 'mailto:hello@spectrogy.com?subject=' +
+                encodeURIComponent('Broken link: ' + location.host + location.pathname);
+        }
+    })();
+</script>
+
+<!-- Cloudflare Web Analytics -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js'
+    data-cf-beacon='{"token": "c90624c7d1974240a02b83da2ffec9eb"}'></script>
+<!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
