@@ -11,6 +11,7 @@
         ".github/**",
         "pool/**",
         "spectra/**",
+        "uaepool/**",
         "README.md"
       ]
     },
@@ -27,6 +28,16 @@
     {
       "target": "spectra",
       "public": "spectra",
+      "ignore": [
+        "firebase.json",
+        ".firebaserc",
+        "**/.*",
+        "**/node_modules/**"
+      ]
+    },
+    {
+      "target": "uaepool",
+      "public": "uaepool",
       "ignore": [
         "firebase.json",
         ".firebaserc",

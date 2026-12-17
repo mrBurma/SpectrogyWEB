@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clear Water, Minimal Chemistry | Spectrogy for Pools and Aquatic Facilities</title>
+<meta name="description" content="Spectrogy is an inline optical sensor that reads the biology of your pool water continuously. Dosing follows the real condition of the loop, so flagship properties hold clear, soft, low-odour water with the minimum chemistry the code allows.">
+<meta property="og:title" content="Clear Water, Minimal Chemistry | Spectrogy for Pools and Aquatic Facilities">
+<meta property="og:description" content="Continuous biological measurement on the circulation loop. Clear, soft water with the minimum chemistry the code allows, built for flagship properties in the Emirates.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://uaepool.spectrogy.com/">
+<meta property="og:image" content="https://uaepool.spectrogy.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clear Water, Minimal Chemistry | Spectrogy for Pools and Aquatic Facilities">
+<meta name="twitter:description" content="Continuous biological measurement on the circulation loop. Clear, soft water with the minimum chemistry the code allows, built for flagship properties in the Emirates.">
+<meta name="twitter:image" content="https://uaepool.spectrogy.com/images/og-cover.jpg">
+<link rel="canonical" href="https://uaepool.spectrogy.com/">
+<link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="shortcut icon" href="/favicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/favicon/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2233;--navy-2:#14344A;--navy-3:#071827;--navy-line:#1E4864;
+  --bg:#ECF2F6;--paper:#F7FBFD;--line:#C9DCE8;
+  --ink:#0E2433;--body:#4B6B80;--label:#4F6E83;
+  --ice:#EAF3F9;--ice-2:#D7E8F3;--ice-3:#A8C6DA;--ice-4:#7C9FB8;
+  --cyan:#63C7E8;--blue:#1F7FA8;--green:#2E7D74;
+  --sans:Archivo,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,serif;
+  --gap:clamp(34px,4vw,52px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[id]{scroll-margin-top:54px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18.5px;line-height:1.6;-webkit-font-smoothing:antialiased;text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.dark :focus-visible,.nav :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:var(--cyan)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+
+/* type */
+h1,h2,h3,p,ul,blockquote{margin:0}
+h1,h2,h3{font-family:var(--sans);font-weight:700;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(38px,6.4vw,80px);line-height:.98;letter-spacing:-.032em;margin-bottom:28px;max-width:13ch}
+h2{font-size:clamp(29px,4vw,46px);line-height:1.06;letter-spacing:-.026em;margin-bottom:22px;max-width:24ch}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.014em}
+.eyebrow{font-family:var(--sans);font-size:13px;line-height:1.5;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--label);margin-bottom:22px}
+.lead{color:var(--body);max-width:62ch}
+.tag{display:block;font-family:var(--sans);font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--label);margin-bottom:8px}
+blockquote{padding-left:clamp(18px,2vw,28px);border-left:3px solid var(--green);font-size:clamp(20px,2.4vw,27px);line-height:1.4;letter-spacing:-.012em;max-width:44ch}
+.note{font-size:14.5px;line-height:1.5;color:var(--label);border-top:1px solid var(--line);padding-top:14px;margin-top:clamp(22px,2.6vw,32px);max-width:82ch}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,34,51,.975);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--navy-line);font-family:var(--sans);font-size:14px;font-weight:600;color:var(--ice-4)}
+.nav-inner{display:flex;align-items:center;gap:clamp(14px,2.6vw,32px);min-height:54px}
+.brand{color:var(--ice);font-weight:700;letter-spacing:.17em;font-size:13px;margin-right:auto}
+.nav-links{display:flex;gap:clamp(14px,2.2vw,28px)}
+.nav a{transition:color .15s}
+.nav a:hover{color:var(--ice)}
+.nav-cta{color:var(--ice);border:1px solid #2A5B7A;padding:6px 14px;white-space:nowrap}
+.nav-cta:hover{border-color:var(--cyan)}
+@media(max-width:960px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:var(--ice);background:linear-gradient(160deg,var(--navy-2) 0%,var(--navy) 55%,var(--navy-3) 100%);padding:clamp(52px,7vw,88px) 0 clamp(48px,6vw,72px)}
+.hero .wrap{position:relative;z-index:2}
+.hero .eyebrow,.dark .eyebrow,footer .eyebrow{color:var(--cyan)}
+.hero .lead{font-size:clamp(19px,2.1vw,24px);line-height:1.5;color:var(--ice-2);max-width:46ch}
+.hero-media{position:absolute;z-index:0;top:0;right:-3px;width:50%;height:100%;object-fit:cover;object-position:60% 52%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 34%);mask-image:linear-gradient(90deg,transparent 0%,#000 34%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(100deg,var(--navy) 0%,rgba(11,34,51,.94) 52%,rgba(11,34,51,.5) 74%,rgba(11,34,51,.16) 100%)}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(34px,4.5vw,48px)}
+.btn{display:inline-block;font-family:var(--sans);font-size:15px;line-height:1.6;font-weight:700;letter-spacing:-.01em;padding:14px 26px;background:var(--ice);color:var(--ink);border:1px solid var(--ice);transition:background .15s,border-color .15s}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.ghost{background:rgba(11,34,51,.4);color:var(--ice);border-color:#2A5B7A}
+.btn.ghost:hover{border-color:var(--cyan)}
+.facts{border-top:1px solid var(--navy-line);margin-top:clamp(40px,5vw,60px);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 26px;font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--ice-3)}
+@media(max-width:820px){
+  .hero{padding-bottom:0}
+  .hero:after{display:none}
+  .hero-media{position:static;display:block;width:calc(100% + 8px);height:auto;aspect-ratio:5/4;margin:20px -4px 0;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%)}
+}
+
+/* sections */
+.light,.dark{padding:clamp(56px,7vw,96px) 0}
+.dark{background:var(--navy);color:var(--ice);border-top:1px solid var(--navy-line)}
+#problem,#platform,#deployment{padding-bottom:clamp(40px,5vw,64px)}
+#commercial{padding-bottom:clamp(40px,5vw,64px)}
+.ruled{padding-top:clamp(40px,5vw,64px)}
+.ruled>.wrap:before{content:"";display:block;height:1px;background:var(--line);margin-bottom:clamp(40px,5vw,64px)}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);color:var(--body)}
+.split>div>*+*{margin-top:16px}
+.split p{max-width:56ch}
+.split .statement{color:var(--ink);font-weight:600;max-width:44ch}
+.dark .split{color:var(--ice-3)}
+.dark .split blockquote{color:var(--ice)}
+.dark .split blockquote+p{padding-left:calc(clamp(18px,2vw,28px) + 3px)}
+.dark .split blockquote+p a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+
+/* hairline cell grids */
+.cells{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:var(--gap)}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cell{background:var(--paper);padding:clamp(20px,2vw,26px)}
+.cell h3{margin-bottom:10px}
+.cell p{font-size:15.5px;line-height:1.55;color:var(--body)}
+.dark .cells{background:var(--navy-line);border-color:var(--navy-line)}
+.dark .cell{background:var(--navy-2)}
+.dark .cell p{color:var(--ice-3)}
+.dark .tag{color:var(--cyan)}
+.dark .note{color:var(--ice-4);border-color:var(--navy-line)}
+.c5 .cell{padding:18px 16px}
+.cell .src{font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--label);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.src a{text-decoration:underline;text-underline-offset:2px}
+.src a:hover{color:var(--blue)}
+@media(max-width:980px){.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.c3,.c5{grid-template-columns:1fr}}
+@media(max-width:600px){.c2,.c4{grid-template-columns:1fr}}
+.cells+blockquote{margin-top:var(--gap)}
+
+/* measurement channels */
+.channels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,3.4vw,52px);margin-top:var(--gap)}
+.channel h3{display:flex;align-items:center;gap:10px;font-size:20px;margin-bottom:8px}
+.channel i{width:12px;height:12px;border-radius:50%;flex:none}
+.channel span{font-size:13px;letter-spacing:.14em;color:var(--label)}
+.channel p{font-size:16.5px;color:var(--body);max-width:52ch}
+.green{background:#2E7D74}.amber{background:#E9A13B}.violet{background:#8B57C2}.blue{background:#3F6FD1}
+.panel{margin-top:var(--gap);background:var(--paper);border:1px solid var(--line);padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(16px,3vw,48px)}
+.panel h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2;letter-spacing:-.018em;max-width:24ch}
+.panel p{font-size:16.5px;color:var(--body);max-width:56ch}
+.panel p+p{margin-top:14px}
+@media(max-width:760px){.channels,.panel{grid-template-columns:1fr}}
+
+/* loop diagram */
+.flow{border:1px solid var(--navy-line);background:var(--navy-3);padding:clamp(18px,2.2vw,26px);margin-top:clamp(30px,3.5vw,44px);display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-family:var(--sans);font-size:13.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ice-4)}
+.flow-node{padding:8px 14px;border:1px solid var(--navy-line)}
+.flow-node.key{border-color:var(--green);color:var(--ice);background:rgba(46,125,116,.18)}
+.flow-arrow{color:#3F7699}
+
+/* timeline */
+.timeline{border-top:2px solid var(--ink);margin-top:clamp(30px,3.6vw,44px)}
+.step{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,44px);padding:22px 0;border-bottom:1px solid var(--line)}
+.step-k{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:-.01em}
+.step p{font-size:16.5px;color:var(--body);max-width:60ch}
+@media(max-width:640px){.step{grid-template-columns:1fr;gap:6px}}
+
+/* commercial */
+.components .cell{padding:clamp(22px,2.6vw,34px)}
+.components h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2;letter-spacing:-.018em}
+.components p{font-size:16.5px}
+.components ul{list-style:none;padding:0;margin-top:20px;border-top:2px solid var(--ink);font-size:15.5px;line-height:1.45;color:var(--body)}
+.components li{padding:11px 0;border-bottom:1px solid var(--line)}
+.components li:last-child{border-bottom:0;padding-bottom:0}
+.terms,.faq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.terms{gap:clamp(18px,2.4vw,32px);margin-top:clamp(22px,2.6vw,32px)}
+.terms h3{font-size:15px;letter-spacing:-.01em;margin-bottom:6px}
+.terms p{font-size:15.5px;line-height:1.55;color:var(--body);max-width:42ch}
+
+/* faq */
+.faq{gap:clamp(28px,3.4vw,48px) clamp(22px,2.8vw,40px);margin-top:clamp(28px,3.4vw,40px)}
+.faq h3{font-size:17.5px;letter-spacing:-.012em;margin-bottom:8px}
+.faq p{font-size:16.5px;color:var(--body);max-width:52ch}
+@media(max-width:980px){.faq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.terms,.faq{grid-template-columns:1fr}}
+
+/* contact */
+footer{background:linear-gradient(160deg,var(--navy-2) 0%,var(--navy) 55%,var(--navy-3) 100%);color:var(--ice);border-top:1px solid var(--navy-line);padding:clamp(56px,7vw,96px) 0 32px}
+footer .lead{color:var(--ice-2)}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;border-top:1px solid var(--navy-line);margin-top:clamp(48px,6vw,80px);padding-top:18px;font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--ice-4)}
+@media print{.nav{position:static}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">SPECTROGY</a>
+    <nav class="nav-links">
+      <a href="#water">Water</a>
+      <a href="#problem">Problem</a>
+      <a href="#measurement">Measurement</a>
+      <a href="#system">System</a>
+      <a href="#platform">Platform</a>
+      <a href="#commercial">Commercial model</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Book a walkthrough</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" class="hero">
+  <div class="wrap">
+   <div class="hero-copy">
+      <p class="eyebrow">Spectrogy for pools and aquatic facilities</p>
+      <h1>Water so clean it needs almost no chemistry.</h1>
+      <p class="lead">Spectrogy reads the biology of your circulation loop continuously, in seconds, on the pipe. Dosing follows the real condition of the water, which holds every pool on the property at the minimum chemistry the code allows: clear, soft, odour free, comfortable on skin and eyes from the first swim of the morning to the last.</p>
+      <div class="btn-row">
+        <a href="#contact" class="btn">Book a technical walkthrough</a>
+      </div>
+      <div class="facts">
+        <span>Reagent free</span>
+        <span>Inline 24/7</span>
+        <span>No consumables</span>
+        <span>Retrofit and new build</span>
+      </div>
+    </div>
+
+  </div>
+  <img class="hero-media" src="/images/hero-rooftop-pool.webp" fetchpriority="high" width="720" height="1080" alt="Rooftop infinity pool overlooking a city skyline">
+</section>
+
+<!-- ============ NEW: WATER AND GUEST EXPERIENCE ============ -->
+<section id="water" class="light">
+  <div class="wrap">
+    <p class="eyebrow">The water your guests feel</p>
+    <h2>Chemistry held to the minimum, because the water is finally measured.</h2>
+    <div class="split">
+      <div>
+        <p>A pool is dosed heavily for one reason: nobody knows what is actually in the water. Operators carry a safety margin because the only biological confirmation they have arrives from a laboratory days later. That margin is what guests smell on the deck, feel in their eyes and see as cloudiness by late afternoon.</p>
+        <p>Spectrogy removes the guesswork. Three optical channels read bacterial activity, biofilm release and organic load on the circulation loop, around the clock. The chemical feed then responds to a live biological signal, and the facility holds the regulated residual steadily, with the overdosing and the emergency shock cycles designed out.</p>
+      </div>
+      <div>
+        <p class="statement">Clear, soft, low odour water, held at a steady and modest residual, all day, across every body of water on the property.</p>
+        <p>Shock treatments become rare events that follow a measured trigger. Chloramine load, the source of the smell and the eye irritation, falls as organic burden is caught while it is still small.</p>
+      </div>
+    </div>
+
+    <div class="cells c4">
+      <div class="cell"><h3>No chlorine smell</h3><p>Chloramines form when free chlorine meets accumulated bather waste. Catching the organic load early keeps that reaction small, and the air above the water stays clean.</p></div>
+      <div class="cell"><h3>Comfortable on skin and eyes</h3><p>A steady, modest residual replaces the swing between under-dosing and correction. Guests swim in water that stays inside the comfortable band all day.</p></div>
+      <div class="cell"><h3>Visibly clear water</h3><p>Biofilm release and particle events are visible to the sensor long before they are visible to the eye. Filtration and backwash are scheduled against evidence.</p></div>
+      <div class="cell"><h3>Open when guests want it</h3><p>Decisions to close, shock or service a body of water rest on a measurement. Precautionary closures on suspicion become unnecessary.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEW: EMIRATES / FLAGSHIP PROPERTIES ============ -->
+<section id="emirates" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">Built for flagship properties</p>
+    <h2>A service standard the Emirates market can see, in the one amenity every guest touches.</h2>
+    <div class="split">
+      <div>
+        <p>Water in the Gulf works harder than almost anywhere. Temperatures above 30 degrees through most of the year, heavy evaporation and make-up, intense occupancy at rooftop pools, beach clubs, spa pools and shaded family pools, and water features that aerate continuously. Every one of those conditions accelerates biological activity in a circulation loop.</p>
+        <p>The region also sets a high bar for what guests expect. A flagship residence, hotel or beach club is judged on detail, and pool water is the detail the guest is physically immersed in. Spectrogy turns that detail into something the property can measure, document and demonstrate.</p>
+      </div>
+      <div>
+        <blockquote>Dubai Municipality requires a free chlorine minimum of 1 to 3 mg/L depending on the pool, pH between 7.2 and 7.6, daily logbook checks and microbiological testing every two months.</blockquote>
+        <p>Source: <a href="https://dmpmedia.dm.gov.ae/uploads/2024/07/DM-HSD-GU81-PSPS2_Public-Swimming-Pools-Safety-Guidelines_V3-26-04-2024-003.pdf">Dubai Municipality, Public Swimming Pools Safety Guidelines (DM-HSD-GU81), section 4-16</a>. Spectrogy covers the full interval between those tests with continuous measurement, and it produces the timestamped record of condition and response that an inspection, an operator contract or an owner review asks for.</p>
+      </div>
+    </div>
+
+    <div class="cells c3">
+      <div class="cell"><span class="tag">For the developer</span><h3>An amenity specification that differentiates</h3><p>Continuous biological monitoring is a line in the technical specification that competing projects do not carry. It supports the premium positioning of the asset and it protects the handover from water quality disputes.</p></div>
+      <div class="cell"><span class="tag">For the operator</span><h3>Fewer incidents, lower chemical spend</h3><p>Dosing driven by live data reduces consumption of chlorine, acid and shock product, and it removes the reactive interventions that consume staff hours at the worst moments.</p></div>
+      <div class="cell"><span class="tag">For the owner</span><h3>Documented duty of care</h3><p>A continuous, exportable record of water condition across every body of water on the estate, available to facility management, to the hygiene permit holder and to the insurer.</p></div>
+    </div>
+
+    <p class="note">Spectrogy is a monitoring instrument. Disinfection, dosing and the testing schedule set by Dubai Municipality, Abu Dhabi City Municipality and Trakhees remain in force and remain the responsibility of the operator. The system lets the facility hold the required residual with precision and evidence.</p>
+  </div>
+</section>
+
+<!-- ============ PROBLEM ============ -->
+<section id="problem" class="light">
+  <div class="wrap">
+    <p class="eyebrow">The problem</p>
+    <h2>Chlorine and pH are proxies. Biology is the actual risk.</h2>
+    <div class="split">
+      <div><p>Every commercial pool runs on the same measurement stack: free chlorine, pH, ORP, temperature, sometimes turbidity. That stack was designed to confirm that a disinfection process is running. It was never designed to see what is living in the water.</p></div>
+      <div><p class="statement">The distance between those two things is where facilities get hurt.</p></div>
+    </div>
+
+    <div class="cells c4">
+      <div class="cell">
+        <h3>Compliant water, sick swimmers</h3>
+        <p>CDC counted 493 outbreaks tied to treated recreational water between 2000 and 2014, with at least 27,219 cases and eight deaths. Where the cause was confirmed, most were organisms that live in biofilm or tolerate chlorine at ordinary setpoints.</p>
+        <p class="src"><a href="https://www.cdc.gov/mmwr/volumes/67/wr/mm6719a3.htm">CDC, MMWR 67(19), 18 May 2018</a></p>
+      </div>
+      <div class="cell"><h3>Biofilm lives past disinfection</h3><p>Biofilm forms on pipe walls, filter media, gutters, surge tanks and jets. Inside that matrix, organisms survive chlorine far above your setpoint. The bulk water reads clean while the surfaces keep seeding it.</p></div>
+      <div class="cell"><h3>Lab culture answers the wrong week</h3><p>A plate count takes 24 to 72 hours, and up to 10 days for <em>Legionella</em>. By the time it lands, the bather load and the water are different. You get history. You need a signal.</p></div>
+      <div class="cell"><h3>The failure is invisible until it is public</h3><p>Closures, health authority action, insurance claims and press coverage all begin with a condition nobody measured for days.</p></div>
+    </div>
+
+    <blockquote>Your controller tells you the disinfection ran. Spectrogy tells you what survived it.</blockquote>
+  </div>
+</section>
+
+<!-- ============ MEASUREMENT ============ -->
+<section id="measurement" class="light ruled">
+  <div class="wrap">
+    <p class="eyebrow">Measurement</p>
+    <h2>Three optical channels. One fingerprint.</h2>
+    <p class="lead">Water flows through a measurement cell on your circulation loop. Three optical measurements run on that stream in a repeating cycle, each describing a different property of what is in the water. Together they form a fingerprint of the condition of the loop.</p>
+
+    <div class="channels">
+      <div class="channel"><h3><i class="green"></i><span>01</span>Laser speckle decorrelation</h3><p>Reads how particles in the stream move. Live bacteria behave differently from inert debris, and the channel separates them.</p></div>
+      <div class="channel"><h3><i class="amber"></i><span>02</span>Autofluorescence</h3><p>Biological material glows under excitation. <em>Pseudomonas aeruginosa</em>, behind hot tub folliculitis and much of the biofilm burden in warm water, carries a distinct emission signature the sensor reads directly.</p></div>
+      <div class="channel"><h3><i class="violet"></i><span>03</span>UV absorbance</h3><p>Quantifies the organic burden in the water: bather waste, byproduct precursors and dissolved compounds. That burden is what consumes your chlorine and feeds bacterial growth.</p></div>
+    </div>
+
+    <div class="panel">
+      <h3>No single channel is sufficient. The answer lives in the combination.</h3>
+      <div>
+        <p>A single channel is ambiguous: a moving particle could be a bacterium or a dust grain, a fluorescence peak could be an organism or sunscreen. The discrimination lives in all three channels read together, by a trained classifier.</p>
+        <p>The sensor captures and uploads. Classification and model updates run on the Spectrogy platform, so every installed sensor uses the current models.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SYSTEM ============ -->
+<section id="system" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">System architecture</p>
+    <h2>Installed on the loop. Reading every minute of every day.</h2>
+
+    <div class="cells c5">
+      <div class="cell"><span class="tag">Step 1 · Sample</span><p>Plumbed into the recirculation loop on a sidestream after filtration. No bottles, no cartridges, no operator handling.</p></div>
+      <div class="cell"><span class="tag">Step 2 · Measure</span><p>Three optical channels acquire in a fast repeating cycle, building a continuous record of the water.</p></div>
+      <div class="cell"><span class="tag">Step 3 · Classify</span><p>Models on the Spectrogy platform compare the live fingerprint against the library and the baseline learned for your pool.</p></div>
+      <div class="cell"><span class="tag">Step 4 · Alert</span><p>Events surface in the dashboard and reach your team by email.</p></div>
+      <div class="cell"><span class="tag">Step 5 · Act and verify</span><p>You adjust dosing, backwash or service the jets, and the sensor shows within minutes whether it worked.</p></div>
+    </div>
+
+    <div class="flow">
+      <div class="flow-node">Pool</div>
+      <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+      <div class="flow-node">Filter</div>
+      <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+      <div class="flow-node key">Spectrogy sensor on sidestream</div>
+      <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+      <div class="flow-node">Heater</div>
+      <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+      <div class="flow-node">Chemical feed</div>
+      <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+      <div class="flow-node">Return</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLATFORM ============ -->
+<section id="platform" class="light">
+  <div class="wrap">
+    <p class="eyebrow">Platform</p>
+    <h2>Every sensor in the field gets smarter on the same day.</h2>
+    <div class="split">
+      <div><p>Spectrogy maintains a central detection library covering pathogens, chemical markers and process signatures across the platform, from greenhouse irrigation water to pools. When a new target is validated, it is pushed to every installed instrument as a software update.</p></div>
+      <div><p class="statement">Your installed base gains new detection capability with no hardware change, no site visit and no additional capital cost.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEPLOYMENT ============ -->
+<section id="deployment" class="light">
+  <div class="wrap">
+    <p class="eyebrow">Getting started</p>
+    <h2>From site survey to live monitoring in 5 weeks.</h2>
+    <div class="timeline">
+      <div class="step"><div class="step-k">Week 1 · Site survey</div><div><p>We review your hydraulic schematic, circulation rates, chemical feed configuration and control panel. Output is a fixed installation plan and integration map.</p></div></div>
+      <div class="step"><div class="step-k">Week 2 · Installation</div><div><p>Sidestream tie in and mount, performed by your contractor or ours. Panel integration and network configuration.</p></div></div>
+      <div class="step"><div class="step-k">Weeks 3 to 4 · Baseline capture</div><div><p>The system learns the normal signature of your specific water: your source water, your bather pattern, your chemistry regime. Alerting thresholds are set against your baseline.</p></div></div>
+      <div class="step"><div class="step-k">Week 5 · Go live</div><div><p>Alerting active, operator training complete, dashboard access issued to your team.</p></div></div>
+      <div class="step"><div class="step-k">Ongoing</div><div><p>Library updates arrive automatically. Support and model tuning are included in the subscription.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMERCIAL MODEL (pricing removed) ============ -->
+<section id="commercial" class="light ruled">
+  <div class="wrap">
+    <p class="eyebrow">Commercial model</p>
+    <h2>Two components. A fixed installation fee, then a subscription per sensor.</h2>
+    <p class="lead">The structure is the same for a single pool and for an estate with thirty bodies of water. Figures for a specific project are issued after the site survey, once the number of sensors, the hydraulic configuration and the integration scope are known.</p>
+
+    <div class="cells c2 components">
+      <div class="cell">
+        <span class="tag">Component one</span>
+        <h3>Fixed installation fee</h3>
+        <p>Paid once, per site, against a plan agreed before any work starts.</p>
+        <ul>
+          <li>Site survey and hydraulic review</li>
+          <li>Mounting kit and sidestream tie in</li>
+          <li>Installation and commissioning</li>
+          <li>Controller, BMS and network integration</li>
+          <li>Baseline capture for each body of water</li>
+          <li>Operator training and dashboard handover</li>
+        </ul>
+      </div>
+      <div class="cell">
+        <span class="tag">Component two</span>
+        <h3>Subscription per sensor</h3>
+        <p>A recurring fee for each installed sensor, quoted per sensor per period.</p>
+        <ul>
+          <li>The instrument itself, with replacement and service covered</li>
+          <li>Cloud dashboard, alerting and reporting</li>
+          <li>Detection library updates as they are validated</li>
+          <li>Model tuning against your water</li>
+          <li>Support for the operating team</li>
+          <li>No reagents, no test strips, no cartridges, no per test cost</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="terms">
+      <div><h3>Scale lowers the rate per sensor</h3><p>The per sensor subscription falls as the number of sensors on one account rises. An estate with many bodies of water carries a materially lower rate than a single pool.</p></div>
+      <div><h3>Risk profile sets the tier</h3><p>Heated pools, spa pools, aerated features and high turnover bodies of water concentrate biological risk and sit in a higher tier than a standard swimming pool.</p></div>
+      <div><h3>Term and deployment choice</h3><p>Annual term with the instrument included. Cloud hosting is the default, and a fully on premise deployment is available where the property requires data to stay on site.</p></div>
+    </div>
+
+    <p class="note">Commercial terms are issued as a written proposal after the site survey. Nothing is committed before the installation plan and the integration map are agreed.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="light ruled">
+  <div class="wrap">
+    <p class="eyebrow">Questions we get from the panel room</p>
+    <h2>Answers before the technical call.</h2>
+    <div class="faq">
+
+    <div>
+        <h3>Does this let us run a pool with no chemistry at all?</h3>
+        <p>A public or hotel pool in the Emirates carries a mandatory disinfectant residual: Dubai Municipality sets a free chlorine minimum of 1 to 3 mg/L depending on the pool, Abu Dhabi sets 1 to 2 mg/L, and that requirement holds for every licensed facility. What Spectrogy changes is the amount of chemistry above that requirement. Dosing driven by a live biological reading lets the facility sit at the lower end of the regulated band with confidence, and it removes the heavy correction cycles that produce odour, irritation and cloudiness.</p>
+      </div>
+    <div>
+        <h3>Does this replace my chemistry controller?</h3>
+        <p>The chemistry controller manages disinfection and pH. Spectrogy monitors the biological and organic condition of the water. They run on the same panel and answer different questions, and the Spectrogy signal can be fed to the controller to drive dosing.</p>
+      </div>
+    <div>
+        <h3>Does it work with salt systems and UV or ozone secondary disinfection?</h3>
+        <p>Yes. The measurement is optical and independent of the disinfection method. Facilities running secondary disinfection often benefit most, because it lets them verify that the secondary system is delivering the biological result it was specified for.</p>
+      </div>
+    <div>
+        <h3>What happens if the internet connection drops?</h3>
+        <p>Classification and alerting run on the Spectrogy platform, so the sensor needs a network connection to deliver results. We plan the connection during the site survey.</p>
+      </div>
+    <div>
+        <h3>How often does it need calibration?</h3>
+        <p>Drift correction runs continuously in software using learned instrument baselines. Scheduled physical service is covered by the subscription.</p>
+      </div>
+    <div>
+        <h3>Can it detect <em>Legionella</em>?</h3>
+        <p>Library status for specific organisms is documented in the technical dossier. General bacterial load, biofilm shedding activity and <em>Pseudomonas</em> signatures are core targets for aquatic deployments. Contact us for the current validated target list.</p>
+      </div>
+    <div>
+        <h3>How does this sit with the Dubai Municipality hygiene permit?</h3>
+        <p>The permit requirements and the mandatory testing schedule stay exactly as they are. Spectrogy covers the interval between those tests and produces a continuous, timestamped record of water condition and of the response to each event, which is the evidence an inspection and an owner review both ask for.</p>
+      </div>
+    <div>
+        <h3>Who owns the data?</h3>
+        <p>The facility owns its measurement data. Aggregated and anonymized signatures contribute to library development under the terms of the subscription agreement.</p>
+      </div>
+    <div>
+        <h3>Is this suitable for retrofit?</h3>
+        <p>Yes. Most installations are retrofits onto existing circulation loops. New build projects gain a cleaner integration path and a lower installation cost, and the sidestream can be designed into the plant room from the start.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<footer id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Next step</p>
+    <h2>A technical walkthrough, then a site survey.</h2>
+    <p class="lead">A 45 minute session with our engineering team covering the measurement principle, the integration path into your plant rooms, the validated target list and the deployment plan for your property. We will ask for a hydraulic schematic and the number of bodies of water on the estate.</p>
+    <div class="btn-row">
+      <a href="mailto:hello@spectrogy.com" class="btn">hello@spectrogy.com</a>
+      <a href="https://spectrogy.com" class="btn ghost">spectrogy.com</a>
+    </div>
+    <div class="foot-bottom">
+      <span>SPECTROGY &copy; 2026</span>
+      <span>Optical liquid intelligence platform</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
