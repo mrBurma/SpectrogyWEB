@@ -103,6 +103,7 @@ blockquote{padding-left:clamp(18px,2vw,28px);border-left:3px solid var(--green);
 .dark .split{color:var(--ice-3)}
 .dark .split blockquote{color:var(--ice)}
 .dark .split blockquote+p{padding-left:calc(clamp(18px,2vw,28px) + 3px)}
+.dark .split blockquote+p a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:820px){.split{grid-template-columns:1fr}}
 
 /* hairline cell grids */
@@ -210,8 +211,6 @@ footer .lead{color:var(--ice-2)}
         <span>Reagent free</span>
         <span>Inline 24/7</span>
         <span>No consumables</span>
-        <span>MODBUS TCP</span>
-        <span>BACnet/IP</span>
         <span>Retrofit and new build</span>
       </div>
     </div>
@@ -228,7 +227,7 @@ footer .lead{color:var(--ice-2)}
     <div class="split">
       <div>
         <p>A pool is dosed heavily for one reason: nobody knows what is actually in the water. Operators carry a safety margin because the only biological confirmation they have arrives from a laboratory days later. That margin is what guests smell on the deck, feel in their eyes and see as cloudiness by late afternoon.</p>
-        <p>Spectrogy removes the guesswork. Four optical channels read bacterial activity, biofilm release and organic load on the circulation loop every minute of every day. The chemical feed then responds to a live biological signal, and the facility holds the regulated residual steadily, with the overdosing and the emergency shock cycles designed out.</p>
+        <p>Spectrogy removes the guesswork. Three optical channels read bacterial activity, biofilm release and organic load on the circulation loop, around the clock. The chemical feed then responds to a live biological signal, and the facility holds the regulated residual steadily, with the overdosing and the emergency shock cycles designed out.</p>
       </div>
       <div>
         <p class="statement">Clear, soft, low odour water, held at a steady and modest residual, all day, across every body of water on the property.</p>
@@ -256,8 +255,8 @@ footer .lead{color:var(--ice-2)}
         <p>The region also sets a high bar for what guests expect. A flagship residence, hotel or beach club is judged on detail, and pool water is the detail the guest is physically immersed in. Spectrogy turns that detail into something the property can measure, document and demonstrate.</p>
       </div>
       <div>
-        <blockquote>Dubai Municipality requires free chlorine between 1.0 and 3.0 mg/L, pH between 7.2 and 7.8, turbidity under 1.0 NTU, with mandatory periodic water testing.</blockquote>
-        <p>Spectrogy covers the full interval between those tests with continuous measurement, and it produces the timestamped record of condition and response that an inspection, an operator contract or an owner review asks for.</p>
+        <blockquote>Dubai Municipality requires a free chlorine minimum of 1 to 3 mg/L depending on the pool, pH between 7.2 and 7.6, daily logbook checks and microbiological testing every two months.</blockquote>
+        <p>Source: <a href="https://dmpmedia.dm.gov.ae/uploads/2024/07/DM-HSD-GU81-PSPS2_Public-Swimming-Pools-Safety-Guidelines_V3-26-04-2024-003.pdf">Dubai Municipality, Public Swimming Pools Safety Guidelines (DM-HSD-GU81), section 4-16</a>. Spectrogy covers the full interval between those tests with continuous measurement, and it produces the timestamped record of condition and response that an inspection, an operator contract or an owner review asks for.</p>
       </div>
     </div>
 
@@ -300,21 +299,20 @@ footer .lead{color:var(--ice-2)}
 <section id="measurement" class="light ruled">
   <div class="wrap">
     <p class="eyebrow">Measurement</p>
-    <h2>Four optical channels. One fingerprint. Read in seconds.</h2>
-    <p class="lead">Water flows through a measurement cell on your circulation loop. Four independent measurements run on that stream continuously, each describing a different property of what is in the water. Together they form a fingerprint of the condition of the loop.</p>
+    <h2>Three optical channels. One fingerprint.</h2>
+    <p class="lead">Water flows through a measurement cell on your circulation loop. Three optical measurements run on that stream in a repeating cycle, each describing a different property of what is in the water. Together they form a fingerprint of the condition of the loop.</p>
 
     <div class="channels">
       <div class="channel"><h3><i class="green"></i><span>01</span>Laser speckle decorrelation</h3><p>Reads how particles in the stream move. Live bacteria behave differently from inert debris, and the channel separates them.</p></div>
       <div class="channel"><h3><i class="amber"></i><span>02</span>Autofluorescence</h3><p>Biological material glows under excitation. <em>Pseudomonas aeruginosa</em>, behind hot tub folliculitis and much of the biofilm burden in warm water, carries a distinct emission signature the sensor reads directly.</p></div>
       <div class="channel"><h3><i class="violet"></i><span>03</span>UV absorbance</h3><p>Quantifies the organic burden in the water: bather waste, byproduct precursors and dissolved compounds. That burden is what consumes your chlorine and feeds bacterial growth.</p></div>
-      <div class="channel"><h3><i class="blue"></i><span>04</span>Ultrasonic transit time</h3><p>Gives flow, density and temperature reference, anchoring the optical readings to real hydraulic conditions.</p></div>
     </div>
 
     <div class="panel">
       <h3>No single channel is sufficient. The answer lives in the combination.</h3>
       <div>
-        <p>A single channel is ambiguous: a moving particle could be a bacterium or a dust grain, a fluorescence peak could be an organism or sunscreen. The discrimination lives in all four channels read together, by a trained classifier, in real time.</p>
-        <p>The models run on the device, so the core measurement holds whatever happens to the network connection.</p>
+        <p>A single channel is ambiguous: a moving particle could be a bacterium or a dust grain, a fluorescence peak could be an organism or sunscreen. The discrimination lives in all three channels read together, by a trained classifier.</p>
+        <p>The sensor captures and uploads. Classification and model updates run on the Spectrogy platform, so every installed sensor uses the current models.</p>
       </div>
     </div>
   </div>
@@ -328,9 +326,9 @@ footer .lead{color:var(--ice-2)}
 
     <div class="cells c5">
       <div class="cell"><span class="tag">Step 1 · Sample</span><p>Plumbed into the recirculation loop on a sidestream after filtration. No bottles, no cartridges, no operator handling.</p></div>
-      <div class="cell"><span class="tag">Step 2 · Measure</span><p>Four channels acquire simultaneously, building a continuous record of the water second by second.</p></div>
-      <div class="cell"><span class="tag">Step 3 · Classify</span><p>Onboard models compare the live fingerprint against the library and the baseline learned for your pool.</p></div>
-      <div class="cell"><span class="tag">Step 4 · Alert</span><p>Events surface in the dashboard and push by SMS, email or straight into your building management system.</p></div>
+      <div class="cell"><span class="tag">Step 2 · Measure</span><p>Three optical channels acquire in a fast repeating cycle, building a continuous record of the water.</p></div>
+      <div class="cell"><span class="tag">Step 3 · Classify</span><p>Models on the Spectrogy platform compare the live fingerprint against the library and the baseline learned for your pool.</p></div>
+      <div class="cell"><span class="tag">Step 4 · Alert</span><p>Events surface in the dashboard and reach your team by email.</p></div>
       <div class="cell"><span class="tag">Step 5 · Act and verify</span><p>You adjust dosing, backwash or service the jets, and the sensor shows within minutes whether it worked.</p></div>
     </div>
 
@@ -356,7 +354,7 @@ footer .lead{color:var(--ice-2)}
     <p class="eyebrow">Platform</p>
     <h2>Every sensor in the field gets smarter on the same day.</h2>
     <div class="split">
-      <div><p>Spectrogy maintains a central detection library covering pathogens, chemical markers and process signatures across all deployments of the platform, in aquatic facilities, greenhouses, industrial cooling loops and process water systems. When a new target is validated, it is pushed to every installed instrument as a software update.</p></div>
+      <div><p>Spectrogy maintains a central detection library covering pathogens, chemical markers and process signatures across the platform, from greenhouse irrigation water to pools. When a new target is validated, it is pushed to every installed instrument as a software update.</p></div>
       <div><p class="statement">Your installed base gains new detection capability with no hardware change, no site visit and no additional capital cost.</p></div>
     </div>
   </div>
@@ -432,7 +430,7 @@ footer .lead{color:var(--ice-2)}
 
     <div>
         <h3>Does this let us run a pool with no chemistry at all?</h3>
-        <p>A public or hotel pool in the Emirates carries a mandatory disinfectant residual: Dubai Municipality sets free chlorine between 1.0 and 3.0 mg/L, Abu Dhabi sets a comparable band, and that requirement holds for every licensed facility. What Spectrogy changes is the amount of chemistry above that requirement. Dosing driven by a live biological reading lets the facility sit at the lower end of the regulated band with confidence, and it removes the heavy correction cycles that produce odour, irritation and cloudiness.</p>
+        <p>A public or hotel pool in the Emirates carries a mandatory disinfectant residual: Dubai Municipality sets a free chlorine minimum of 1 to 3 mg/L depending on the pool, Abu Dhabi sets 1 to 2 mg/L, and that requirement holds for every licensed facility. What Spectrogy changes is the amount of chemistry above that requirement. Dosing driven by a live biological reading lets the facility sit at the lower end of the regulated band with confidence, and it removes the heavy correction cycles that produce odour, irritation and cloudiness.</p>
       </div>
     <div>
         <h3>Does this replace my chemistry controller?</h3>
@@ -444,7 +442,7 @@ footer .lead{color:var(--ice-2)}
       </div>
     <div>
         <h3>What happens if the internet connection drops?</h3>
-        <p>Measurement and classification continue on the device. Data buffers locally and syncs when the connection returns. Local alarm outputs remain active.</p>
+        <p>Classification and alerting run on the Spectrogy platform, so the sensor needs a network connection to deliver results. We plan the connection during the site survey.</p>
       </div>
     <div>
         <h3>How often does it need calibration?</h3>
