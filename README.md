@@ -8,6 +8,7 @@
   <a href="https://spectrogy.com"><img alt="spectrogy.com" src="https://img.shields.io/badge/live-spectrogy.com-0A7CFF"></a>
   <a href="https://pool.spectrogy.com"><img alt="pool" src="https://img.shields.io/badge/live-pool.spectrogy.com-00B8D4"></a>
   <a href="https://spectra.spectrogy.com"><img alt="spectra" src="https://img.shields.io/badge/live-spectra.spectrogy.com-7C4DFF"></a>
+  <a href="https://uaepool.spectrogy.com"><img alt="uaepool" src="https://img.shields.io/badge/live-uaepool.spectrogy.com-1F7FA8"></a>
   <img alt="Firebase Hosting" src="https://img.shields.io/badge/Firebase-Hosting-FFCA28?logo=firebase&logoColor=black">
   <img alt="CI" src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white">
 </p>
@@ -17,13 +18,14 @@
 
 ---
 
-## Three sites, one repo
+## Four sites, one repo
 
 | Folder | Domain | What it's about |
 |---|---|---|
 | `/` | [spectrogy.com](https://spectrogy.com) | the platform: optical sensing for agriculture, water, beverages, biotech and industrial processes |
 | `pool/` | [pool.spectrogy.com](https://pool.spectrogy.com) | continuous biological monitoring for commercial pools: bacterial load, biofilm and organic contamination in real time, no reagents |
 | `spectra/` | [spectra.spectrogy.com](https://spectra.spectrogy.com) | **Spectra**, a pocket breath instrument: 14 channels from a single exhale |
+| `uaepool/` | [uaepool.spectrogy.com](https://uaepool.spectrogy.com) | pools and aquatic facilities in the Emirates: steady, minimal chemistry driven by continuous biological measurement |
 
 ### The science behind the marketing
 
@@ -43,8 +45,9 @@ Spectrogy sensors read liquids with light instead of reagents:
 ├── images/  favicon/     assets (webp, because bandwidth is not free)
 ├── pool/                 pool.spectrogy.com   (own favicon + OG cover)
 ├── spectra/              spectra.spectrogy.com
+├── uaepool/              uaepool.spectrogy.com (own favicon, OG cover, robots + sitemap)
 ├── robots.txt  sitemap.xml
-├── firebase.json         three hosting targets: main · pool · spectra
+├── firebase.json         four hosting targets: main · pool · spectra · uaepool
 └── .github/workflows/    deploy on merge, preview channel on PR
 ```
 
@@ -54,7 +57,7 @@ Every push to `main` deploys to Firebase Hosting through GitHub Actions. A pull 
 
 ```bash
 # manual deploy, if you enjoy typing
-firebase deploy --only hosting          # all three targets
+firebase deploy --only hosting          # all four targets
 firebase deploy --only hosting:pool     # just one
 ```
 
